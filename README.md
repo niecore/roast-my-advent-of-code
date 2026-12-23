@@ -1,11 +1,13 @@
 # roast-my-advent-of-code
 
-A Claude Code skill that reviews your Advent of Code solutions. It makes fun of your code, then explains one or two language features that would have made it easier.
+A Claude Code skill that reviews your Advent of Code solutions. It makes fun of
+your code, then explains one or two language features that would have made it
+easier.
 
 ## Install
 
 ```
-git clone <repo-url> ~/.claude/skills/roast-my-advent-of-code
+git clone https://github.com/niecore/roast-my-advent-of-code.git ~/.claude/skills/roast-my-advent-of-code
 ```
 
 ## Use
